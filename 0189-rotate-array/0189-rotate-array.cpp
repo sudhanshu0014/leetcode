@@ -1,9 +1,12 @@
 class Solution {
 public:
     void rotate(vector<int>& nums, int k) {
+
         vector<int> arr;
         int len = nums.size();
         k=k%len;
+        
+        if(len ==0 || k ==0) return;
 
         for(int i=k ; i>0 ;i--){
             arr.push_back(nums[len -i]);
